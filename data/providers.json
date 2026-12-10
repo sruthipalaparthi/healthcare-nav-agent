@@ -1,0 +1,769 @@
+[
+  {
+    "provider_id": "P001",
+    "name": "Dr. Grace Ramos",
+    "specialty": "Orthopedics",
+    "is_pcp": false,
+    "networks": [
+      "MERIDIAN_HMO"
+    ],
+    "accepting_new_patients": true,
+    "onsite_lab": true,
+    "onsite_imaging": false,
+    "city": "Albany",
+    "zip": "12203",
+    "next_available": "2026-12-03"
+  },
+  {
+    "provider_id": "P002",
+    "name": "Dr. Victor Hartwell",
+    "specialty": "Cardiology",
+    "is_pcp": false,
+    "networks": [
+      "MERIDIAN_HMO"
+    ],
+    "accepting_new_patients": true,
+    "onsite_lab": true,
+    "onsite_imaging": false,
+    "city": "Saratoga Springs",
+    "zip": "12866",
+    "next_available": "2026-12-07"
+  },
+  {
+    "provider_id": "P003",
+    "name": "Dr. Fatima Venkat",
+    "specialty": "Dermatology",
+    "is_pcp": false,
+    "networks": [
+      "MERIDIAN_HMO",
+      "ACMECARE_PPO"
+    ],
+    "accepting_new_patients": true,
+    "onsite_lab": false,
+    "onsite_imaging": false,
+    "city": "Saratoga Springs",
+    "zip": "12866",
+    "next_available": "2026-12-03"
+  },
+  {
+    "provider_id": "P004",
+    "name": "Dr. Grace Hartwell",
+    "specialty": "Endocrinology",
+    "is_pcp": false,
+    "networks": [
+      "MERIDIAN_HMO"
+    ],
+    "accepting_new_patients": true,
+    "onsite_lab": true,
+    "onsite_imaging": false,
+    "city": "Latham",
+    "zip": "12110",
+    "next_available": "2027-01-08"
+  },
+  {
+    "provider_id": "P005",
+    "name": "Dr. Lena Okafor",
+    "specialty": "Gastroenterology",
+    "is_pcp": false,
+    "networks": [
+      "MERIDIAN_HMO"
+    ],
+    "accepting_new_patients": true,
+    "onsite_lab": true,
+    "onsite_imaging": false,
+    "city": "Troy",
+    "zip": "12180",
+    "next_available": "2026-12-15"
+  },
+  {
+    "provider_id": "P006",
+    "name": "Dr. Grace Hartwell",
+    "specialty": "Neurology",
+    "is_pcp": false,
+    "networks": [
+      "MERIDIAN_HMO",
+      "ACMECARE_PPO"
+    ],
+    "accepting_new_patients": true,
+    "onsite_lab": true,
+    "onsite_imaging": false,
+    "city": "Schenectady",
+    "zip": "12305",
+    "next_available": "2027-01-09"
+  },
+  {
+    "provider_id": "P007",
+    "name": "Dr. Omar Delacroix",
+    "specialty": "Physical Therapy",
+    "is_pcp": false,
+    "networks": [
+      "MERIDIAN_HMO",
+      "ACMECARE_PPO"
+    ],
+    "accepting_new_patients": false,
+    "onsite_lab": true,
+    "onsite_imaging": false,
+    "city": "Albany",
+    "zip": "12203",
+    "next_available": "2027-01-06"
+  },
+  {
+    "provider_id": "P008",
+    "name": "Dr. Jordan Delacroix",
+    "specialty": "Primary Care",
+    "is_pcp": true,
+    "networks": [
+      "MERIDIAN_HMO"
+    ],
+    "accepting_new_patients": false,
+    "onsite_lab": false,
+    "onsite_imaging": false,
+    "city": "Troy",
+    "zip": "12180",
+    "next_available": "2026-12-06"
+  },
+  {
+    "provider_id": "P009",
+    "name": "Dr. Asha Castellano",
+    "specialty": "Orthopedics",
+    "is_pcp": false,
+    "networks": [
+      "ACMECARE_PPO"
+    ],
+    "accepting_new_patients": true,
+    "onsite_lab": true,
+    "onsite_imaging": true,
+    "city": "Troy",
+    "zip": "12180",
+    "next_available": "2026-12-08"
+  },
+  {
+    "provider_id": "P010",
+    "name": "Dr. Grace Venkat",
+    "specialty": "Cardiology",
+    "is_pcp": false,
+    "networks": [
+      "MERIDIAN_HMO",
+      "ACMECARE_PPO"
+    ],
+    "accepting_new_patients": true,
+    "onsite_lab": false,
+    "onsite_imaging": false,
+    "city": "Troy",
+    "zip": "12180",
+    "next_available": "2027-01-13"
+  },
+  {
+    "provider_id": "P011",
+    "name": "Dr. Noah Lindqvist",
+    "specialty": "Dermatology",
+    "is_pcp": false,
+    "networks": [
+      "ACMECARE_PPO"
+    ],
+    "accepting_new_patients": true,
+    "onsite_lab": false,
+    "onsite_imaging": false,
+    "city": "Troy",
+    "zip": "12180",
+    "next_available": "2027-01-05"
+  },
+  {
+    "provider_id": "P012",
+    "name": "Dr. Lena Hartwell",
+    "specialty": "Endocrinology",
+    "is_pcp": false,
+    "networks": [
+      "MERIDIAN_HMO"
+    ],
+    "accepting_new_patients": false,
+    "onsite_lab": false,
+    "onsite_imaging": false,
+    "city": "Saratoga Springs",
+    "zip": "12866",
+    "next_available": "2026-12-16"
+  },
+  {
+    "provider_id": "P013",
+    "name": "Dr. Priya Ramos",
+    "specialty": "Gastroenterology",
+    "is_pcp": false,
+    "networks": [
+      "MERIDIAN_HMO",
+      "ACMECARE_PPO"
+    ],
+    "accepting_new_patients": false,
+    "onsite_lab": true,
+    "onsite_imaging": false,
+    "city": "Latham",
+    "zip": "12110",
+    "next_available": "2026-12-19"
+  },
+  {
+    "provider_id": "P014",
+    "name": "Dr. Mei Lindqvist",
+    "specialty": "Neurology",
+    "is_pcp": false,
+    "networks": [
+      "ACMECARE_PPO"
+    ],
+    "accepting_new_patients": true,
+    "onsite_lab": false,
+    "onsite_imaging": true,
+    "city": "Latham",
+    "zip": "12110",
+    "next_available": "2026-12-27"
+  },
+  {
+    "provider_id": "P015",
+    "name": "Dr. Asha Brennan",
+    "specialty": "Physical Therapy",
+    "is_pcp": false,
+    "networks": [
+      "MERIDIAN_HMO"
+    ],
+    "accepting_new_patients": false,
+    "onsite_lab": true,
+    "onsite_imaging": false,
+    "city": "Saratoga Springs",
+    "zip": "12866",
+    "next_available": "2026-12-29"
+  },
+  {
+    "provider_id": "P016",
+    "name": "Dr. Jordan Okafor",
+    "specialty": "Primary Care",
+    "is_pcp": true,
+    "networks": [
+      "MERIDIAN_HMO"
+    ],
+    "accepting_new_patients": true,
+    "onsite_lab": false,
+    "onsite_imaging": false,
+    "city": "Latham",
+    "zip": "12110",
+    "next_available": "2026-12-07"
+  },
+  {
+    "provider_id": "P017",
+    "name": "Dr. Priya Thakkar",
+    "specialty": "Orthopedics",
+    "is_pcp": false,
+    "networks": [
+      "ACMECARE_PPO"
+    ],
+    "accepting_new_patients": true,
+    "onsite_lab": false,
+    "onsite_imaging": true,
+    "city": "Latham",
+    "zip": "12110",
+    "next_available": "2027-01-09"
+  },
+  {
+    "provider_id": "P018",
+    "name": "Dr. Marcus Delacroix",
+    "specialty": "Cardiology",
+    "is_pcp": false,
+    "networks": [
+      "MERIDIAN_HMO",
+      "ACMECARE_PPO"
+    ],
+    "accepting_new_patients": false,
+    "onsite_lab": false,
+    "onsite_imaging": false,
+    "city": "Saratoga Springs",
+    "zip": "12866",
+    "next_available": "2026-12-02"
+  },
+  {
+    "provider_id": "P019",
+    "name": "Dr. Omar Thakkar",
+    "specialty": "Dermatology",
+    "is_pcp": false,
+    "networks": [
+      "MERIDIAN_HMO"
+    ],
+    "accepting_new_patients": true,
+    "onsite_lab": false,
+    "onsite_imaging": false,
+    "city": "Schenectady",
+    "zip": "12305",
+    "next_available": "2026-12-09"
+  },
+  {
+    "provider_id": "P020",
+    "name": "Dr. Kenji Ashby",
+    "specialty": "Endocrinology",
+    "is_pcp": false,
+    "networks": [
+      "MERIDIAN_HMO"
+    ],
+    "accepting_new_patients": false,
+    "onsite_lab": true,
+    "onsite_imaging": false,
+    "city": "Schenectady",
+    "zip": "12305",
+    "next_available": "2027-01-03"
+  },
+  {
+    "provider_id": "P021",
+    "name": "Dr. Fatima Lindqvist",
+    "specialty": "Gastroenterology",
+    "is_pcp": false,
+    "networks": [
+      "ACMECARE_PPO"
+    ],
+    "accepting_new_patients": false,
+    "onsite_lab": false,
+    "onsite_imaging": false,
+    "city": "Saratoga Springs",
+    "zip": "12866",
+    "next_available": "2027-01-09"
+  },
+  {
+    "provider_id": "P022",
+    "name": "Dr. Lena Whitfield",
+    "specialty": "Neurology",
+    "is_pcp": false,
+    "networks": [
+      "MERIDIAN_HMO"
+    ],
+    "accepting_new_patients": true,
+    "onsite_lab": true,
+    "onsite_imaging": false,
+    "city": "Saratoga Springs",
+    "zip": "12866",
+    "next_available": "2026-12-02"
+  },
+  {
+    "provider_id": "P023",
+    "name": "Dr. Jordan Ramos",
+    "specialty": "Physical Therapy",
+    "is_pcp": false,
+    "networks": [
+      "MERIDIAN_HMO",
+      "ACMECARE_PPO"
+    ],
+    "accepting_new_patients": false,
+    "onsite_lab": true,
+    "onsite_imaging": false,
+    "city": "Schenectady",
+    "zip": "12305",
+    "next_available": "2026-12-17"
+  },
+  {
+    "provider_id": "P024",
+    "name": "Dr. Elena Lindqvist",
+    "specialty": "Primary Care",
+    "is_pcp": true,
+    "networks": [
+      "MERIDIAN_HMO",
+      "ACMECARE_PPO"
+    ],
+    "accepting_new_patients": true,
+    "onsite_lab": false,
+    "onsite_imaging": false,
+    "city": "Latham",
+    "zip": "12110",
+    "next_available": "2026-12-06"
+  },
+  {
+    "provider_id": "P025",
+    "name": "Dr. Victor Ramos",
+    "specialty": "Orthopedics",
+    "is_pcp": false,
+    "networks": [
+      "MERIDIAN_HMO",
+      "ACMECARE_PPO"
+    ],
+    "accepting_new_patients": false,
+    "onsite_lab": false,
+    "onsite_imaging": false,
+    "city": "Schenectady",
+    "zip": "12305",
+    "next_available": "2027-01-04"
+  },
+  {
+    "provider_id": "P026",
+    "name": "Dr. Diego Whitfield",
+    "specialty": "Cardiology",
+    "is_pcp": false,
+    "networks": [
+      "MERIDIAN_HMO",
+      "ACMECARE_PPO"
+    ],
+    "accepting_new_patients": true,
+    "onsite_lab": true,
+    "onsite_imaging": false,
+    "city": "Latham",
+    "zip": "12110",
+    "next_available": "2027-01-13"
+  },
+  {
+    "provider_id": "P027",
+    "name": "Dr. Avery Moreau",
+    "specialty": "Dermatology",
+    "is_pcp": false,
+    "networks": [
+      "MERIDIAN_HMO",
+      "ACMECARE_PPO"
+    ],
+    "accepting_new_patients": true,
+    "onsite_lab": true,
+    "onsite_imaging": false,
+    "city": "Albany",
+    "zip": "12203",
+    "next_available": "2026-12-23"
+  },
+  {
+    "provider_id": "P028",
+    "name": "Dr. Jordan Ramos",
+    "specialty": "Endocrinology",
+    "is_pcp": false,
+    "networks": [
+      "MERIDIAN_HMO"
+    ],
+    "accepting_new_patients": false,
+    "onsite_lab": false,
+    "onsite_imaging": false,
+    "city": "Albany",
+    "zip": "12203",
+    "next_available": "2027-01-11"
+  },
+  {
+    "provider_id": "P029",
+    "name": "Dr. Noah Castellano",
+    "specialty": "Gastroenterology",
+    "is_pcp": false,
+    "networks": [
+      "MERIDIAN_HMO",
+      "ACMECARE_PPO"
+    ],
+    "accepting_new_patients": true,
+    "onsite_lab": false,
+    "onsite_imaging": false,
+    "city": "Albany",
+    "zip": "12203",
+    "next_available": "2027-01-03"
+  },
+  {
+    "provider_id": "P030",
+    "name": "Dr. Samuel Ramos",
+    "specialty": "Neurology",
+    "is_pcp": false,
+    "networks": [
+      "ACMECARE_PPO"
+    ],
+    "accepting_new_patients": false,
+    "onsite_lab": true,
+    "onsite_imaging": true,
+    "city": "Saratoga Springs",
+    "zip": "12866",
+    "next_available": "2027-01-07"
+  },
+  {
+    "provider_id": "P031",
+    "name": "Dr. Victor Thakkar",
+    "specialty": "Physical Therapy",
+    "is_pcp": false,
+    "networks": [
+      "ACMECARE_PPO"
+    ],
+    "accepting_new_patients": false,
+    "onsite_lab": true,
+    "onsite_imaging": false,
+    "city": "Latham",
+    "zip": "12110",
+    "next_available": "2026-12-24"
+  },
+  {
+    "provider_id": "P032",
+    "name": "Dr. Asha Venkat",
+    "specialty": "Primary Care",
+    "is_pcp": true,
+    "networks": [
+      "ACMECARE_PPO"
+    ],
+    "accepting_new_patients": false,
+    "onsite_lab": true,
+    "onsite_imaging": false,
+    "city": "Albany",
+    "zip": "12203",
+    "next_available": "2026-12-05"
+  },
+  {
+    "provider_id": "P033",
+    "name": "Dr. Mei Lindqvist",
+    "specialty": "Orthopedics",
+    "is_pcp": false,
+    "networks": [
+      "ACMECARE_PPO"
+    ],
+    "accepting_new_patients": true,
+    "onsite_lab": false,
+    "onsite_imaging": false,
+    "city": "Troy",
+    "zip": "12180",
+    "next_available": "2026-12-14"
+  },
+  {
+    "provider_id": "P034",
+    "name": "Dr. Marcus Hartwell",
+    "specialty": "Cardiology",
+    "is_pcp": false,
+    "networks": [
+      "MERIDIAN_HMO",
+      "ACMECARE_PPO"
+    ],
+    "accepting_new_patients": false,
+    "onsite_lab": false,
+    "onsite_imaging": false,
+    "city": "Albany",
+    "zip": "12203",
+    "next_available": "2026-12-30"
+  },
+  {
+    "provider_id": "P035",
+    "name": "Dr. Kenji Thakkar",
+    "specialty": "Dermatology",
+    "is_pcp": false,
+    "networks": [
+      "ACMECARE_PPO"
+    ],
+    "accepting_new_patients": true,
+    "onsite_lab": false,
+    "onsite_imaging": false,
+    "city": "Albany",
+    "zip": "12203",
+    "next_available": "2026-12-17"
+  },
+  {
+    "provider_id": "P036",
+    "name": "Dr. Asha Hartwell",
+    "specialty": "Endocrinology",
+    "is_pcp": false,
+    "networks": [
+      "ACMECARE_PPO"
+    ],
+    "accepting_new_patients": true,
+    "onsite_lab": false,
+    "onsite_imaging": false,
+    "city": "Albany",
+    "zip": "12203",
+    "next_available": "2026-12-12"
+  },
+  {
+    "provider_id": "P037",
+    "name": "Dr. Victor Venkat",
+    "specialty": "Gastroenterology",
+    "is_pcp": false,
+    "networks": [
+      "MERIDIAN_HMO",
+      "ACMECARE_PPO"
+    ],
+    "accepting_new_patients": false,
+    "onsite_lab": false,
+    "onsite_imaging": false,
+    "city": "Latham",
+    "zip": "12110",
+    "next_available": "2026-12-20"
+  },
+  {
+    "provider_id": "P038",
+    "name": "Dr. Fatima Castellano",
+    "specialty": "Neurology",
+    "is_pcp": false,
+    "networks": [
+      "MERIDIAN_HMO"
+    ],
+    "accepting_new_patients": false,
+    "onsite_lab": false,
+    "onsite_imaging": true,
+    "city": "Latham",
+    "zip": "12110",
+    "next_available": "2026-12-11"
+  },
+  {
+    "provider_id": "P039",
+    "name": "Dr. Jordan Moreau",
+    "specialty": "Physical Therapy",
+    "is_pcp": false,
+    "networks": [
+      "ACMECARE_PPO"
+    ],
+    "accepting_new_patients": true,
+    "onsite_lab": false,
+    "onsite_imaging": false,
+    "city": "Schenectady",
+    "zip": "12305",
+    "next_available": "2026-12-05"
+  },
+  {
+    "provider_id": "P040",
+    "name": "Dr. Priya Lindqvist",
+    "specialty": "Primary Care",
+    "is_pcp": true,
+    "networks": [
+      "MERIDIAN_HMO"
+    ],
+    "accepting_new_patients": true,
+    "onsite_lab": false,
+    "onsite_imaging": false,
+    "city": "Troy",
+    "zip": "12180",
+    "next_available": "2026-12-05"
+  },
+  {
+    "provider_id": "P041",
+    "name": "Dr. Marcus Moreau",
+    "specialty": "Orthopedics",
+    "is_pcp": false,
+    "networks": [
+      "MERIDIAN_HMO"
+    ],
+    "accepting_new_patients": true,
+    "onsite_lab": true,
+    "onsite_imaging": true,
+    "city": "Troy",
+    "zip": "12180",
+    "next_available": "2026-12-27"
+  },
+  {
+    "provider_id": "P042",
+    "name": "Dr. Lena Castellano",
+    "specialty": "Cardiology",
+    "is_pcp": false,
+    "networks": [
+      "MERIDIAN_HMO"
+    ],
+    "accepting_new_patients": true,
+    "onsite_lab": true,
+    "onsite_imaging": false,
+    "city": "Saratoga Springs",
+    "zip": "12866",
+    "next_available": "2027-01-07"
+  },
+  {
+    "provider_id": "P043",
+    "name": "Dr. Elena Delacroix",
+    "specialty": "Dermatology",
+    "is_pcp": false,
+    "networks": [
+      "MERIDIAN_HMO",
+      "ACMECARE_PPO"
+    ],
+    "accepting_new_patients": true,
+    "onsite_lab": true,
+    "onsite_imaging": false,
+    "city": "Schenectady",
+    "zip": "12305",
+    "next_available": "2026-12-27"
+  },
+  {
+    "provider_id": "P044",
+    "name": "Dr. Mei Moreau",
+    "specialty": "Endocrinology",
+    "is_pcp": false,
+    "networks": [
+      "MERIDIAN_HMO",
+      "ACMECARE_PPO"
+    ],
+    "accepting_new_patients": false,
+    "onsite_lab": true,
+    "onsite_imaging": false,
+    "city": "Albany",
+    "zip": "12203",
+    "next_available": "2026-12-02"
+  },
+  {
+    "provider_id": "P045",
+    "name": "Dr. Grace Lindqvist",
+    "specialty": "Gastroenterology",
+    "is_pcp": false,
+    "networks": [
+      "ACMECARE_PPO"
+    ],
+    "accepting_new_patients": false,
+    "onsite_lab": false,
+    "onsite_imaging": false,
+    "city": "Troy",
+    "zip": "12180",
+    "next_available": "2027-01-03"
+  },
+  {
+    "provider_id": "P046",
+    "name": "Dr. Kenji Whitfield",
+    "specialty": "Neurology",
+    "is_pcp": false,
+    "networks": [
+      "MERIDIAN_HMO",
+      "ACMECARE_PPO"
+    ],
+    "accepting_new_patients": true,
+    "onsite_lab": false,
+    "onsite_imaging": false,
+    "city": "Schenectady",
+    "zip": "12305",
+    "next_available": "2026-12-20"
+  },
+  {
+    "provider_id": "P047",
+    "name": "Dr. Omar Delacroix",
+    "specialty": "Physical Therapy",
+    "is_pcp": false,
+    "networks": [
+      "MERIDIAN_HMO"
+    ],
+    "accepting_new_patients": false,
+    "onsite_lab": true,
+    "onsite_imaging": false,
+    "city": "Saratoga Springs",
+    "zip": "12866",
+    "next_available": "2026-12-02"
+  },
+  {
+    "provider_id": "P048",
+    "name": "Dr. Elena Castellano",
+    "specialty": "Primary Care",
+    "is_pcp": true,
+    "networks": [
+      "ACMECARE_PPO"
+    ],
+    "accepting_new_patients": true,
+    "onsite_lab": false,
+    "onsite_imaging": false,
+    "city": "Albany",
+    "zip": "12203",
+    "next_available": "2026-12-08"
+  },
+  {
+    "provider_id": "P049",
+    "name": "Dr. Grace Ashby",
+    "specialty": "Orthopedics",
+    "is_pcp": false,
+    "networks": [
+      "ACMECARE_PPO"
+    ],
+    "accepting_new_patients": true,
+    "onsite_lab": false,
+    "onsite_imaging": true,
+    "city": "Troy",
+    "zip": "12180",
+    "next_available": "2027-01-14"
+  },
+  {
+    "provider_id": "P050",
+    "name": "Dr. Jordan Hartwell",
+    "specialty": "Cardiology",
+    "is_pcp": false,
+    "networks": [
+      "ACMECARE_PPO"
+    ],
+    "accepting_new_patients": false,
+    "onsite_lab": false,
+    "onsite_imaging": false,
+    "city": "Latham",
+    "zip": "12110",
+    "next_available": "2026-12-19"
+  }
+]
